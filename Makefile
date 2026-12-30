@@ -1,7 +1,7 @@
 
 ####### Compiler, tools and options
 MKDIR         = mkdir -p
-COPY	      = cp -at
+COPY	      = cp -a
 
 # default install path
 PREFIX = /usr/local
@@ -11,4 +11,4 @@ INSTALL_PATH = $(PREFIX)/share/CTB
 all:
 
 install:
-	$(MKDIR) "$(INSTALL_PATH)/matlab" && $(COPY) "$(INSTALL_PATH)/matlab" *.m && $(COPY) "$(INSTALL_PATH)" license.txt readme.txt
+	$(MKDIR) "$(INSTALL_PATH)/matlab" && $(COPY) *.m "$(INSTALL_PATH)/matlab" && $(COPY) license.txt readme.txt "$(INSTALL_PATH)"
